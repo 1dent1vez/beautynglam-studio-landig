@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beauty&Glam Studio — Belleza que destaca</title>
+  <meta name="description" content="Salón de belleza en Metepec. Alaciado nanoplastia, extensiones de pestañas, uñas, pedicure y más. Reserva por WhatsApp." />
+
+  <!-- Preload correcto a archivo (mejora LCP en móvil) -->
+  <link rel="preload" as="image"
+        href="images/hero/hero-mobile.webp"
+        imagesrcset="images/hero/hero-desktop.webp 1200w, images/hero/hero-mobile.webp 720w" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Favicon con MIME correcto + PWA tint -->
+  <link rel="icon" href="images/icons/BG.png" type="image/png" />
+  <link rel="apple-touch-icon" href="images/icons/BG-180.png" />
+  <meta name="theme-color" content="#000000" />
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- LocalBusiness JSON-LD (actualiza url e imagen con ABSOLUTAS cuando tengas dominio) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BeautySalon",
+    "name":"Beauty&Glam Studio",
+    "image":"https://example.com/images/hero/hero-desktop.webp",
+    "telephone":"+52 722 964 3851",
+    "email":"fannypaonc78@gmail.com",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Circuito Exterior Metropolitano 325, López Mateos, 20 de Noviembre, Col. Agrícola Lázaro Cárdenas",
+      "postalCode":"52148",
+      "addressLocality":"Metepec",
+      "addressRegion":"Estado de México",
+      "addressCountry":"MX"
+    },
+    "openingHours":"Mo-Sa 11:00-19:00",
+    "url":"https://example.com"
+  }
+  </script>
+</head>
+<body>
+  <!-- Header fijo -->
+  <header class="header" role="banner">
+    <a class="brand" href="#hero" aria-label="Beauty & Glam Studio">
+      <img
+        src="images/logo/logo sin fondo.png"
+        alt="Beauty & Glam Studio logo"
+        width="150" height="48"
+        decoding="async" />
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+      <ul id="menu" class="nav__list">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+<li><a href="#confianza">Confianza</a></li>
+      </ul>
+    </nav>
+
+    <a id="ctaHeader" class="btn btn--primary" href="#" rel="noopener" target="_blank">Reservar WhatsApp</a>
+  </header>
+
+  <!-- HERO 100% por código (sin imagen), con FAB WhatsApp en móvil -->
+  <section id="hero" class="hero" aria-labelledby="hero-title">
+    <div class="hero__bg"></div>
+
+    <div class="hero__content">
+      <h1 id="hero-title">Belleza que destaca</h1>
+      <p>Resultados visibles con técnicas profesionales.</p>
+      <a id="ctaHero" class="btn btn--primary btn--xl" href="#" target="_blank" rel="noopener">Reservar ahora</a>
+    </div>
+
+    <!-- Botón flotante WhatsApp (móvil) -->
+    <a id="waFab" class="fab-wa" href="#" aria-label="Reservar por WhatsApp">
+      <!-- Inline SVG para no depender de assets -->
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+        <path fill="#fff" d="M19.11 17.37c-.26-.13-1.52-.75-1.76-.84-.24-.1-.42-.13-.6.13-.18.26-.69.84-.85 1.02-.16.18-.31.2-.57.07-.26-.13-1.08-.4-2.06-1.28-.76-.68-1.28-1.52-1.44-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.31.38-.46.13-.15.17-.26.26-.44.09-.18.04-.33-.02-.46-.06-.13-.6-1.45-.82-1.98-.22-.53-.44-.44-.6-.44-.15 0-.33-.02-.51-.02-.18 0-.46.07-.7.33-.24.26-.92.9-.92 2.2s.94 2.55 1.07 2.73c.13.18 1.86 2.84 4.51 3.98.63.27 1.12.43 1.5.55.63.2 1.2.17 1.65.1.5-.07 1.52-.62 1.74-1.22.22-.6.22-1.1.15-1.22-.07-.12-.24-.18-.5-.31zM16.02 5.33C10.5 5.33 6 9.8 6 15.31c0 2.42.79 4.66 2.14 6.47L7 27l5.34-1.4c1.76 1.07 3.83 1.69 6.07 1.69 5.52 0 10.02-4.47 10.02-9.98 0-5.51-4.5-9.98-10.02-9.98zm0 18.07c-1.9 0-3.66-.56-5.13-1.52l-.37-.24-3.05.8.82-2.98-.25-.39c-1.1-1.55-1.73-3.42-1.73-5.39 0-5.14 4.19-9.31 9.34-9.31s9.34 4.17 9.34 9.31c0 5.14-4.19 9.31-9.34 9.31z"/>
+      </svg>
+    </a>
+  </section>
+<section id="reservar" class="section" aria-labelledby="reservar-title">
+  <div class="container">
+    <h2 id="reservar-title" class="section__title">Reserva tu cita</h2>
+    <p class="section__subtitle">Si prefieres no usar WhatsApp, completa el formulario.</p>
+
+    <form id="formReserva" class="form" novalidate>
+      <div class="form__row">
+        <label for="rNombre">Nombre *</label>
+        <input id="rNombre" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre completo" />
+        <small class="err" data-for="rNombre"></small>
+      </div>
+
+      <div class="form__row">
+        <label for="rServicio">Servicio *</label>
+        <select id="rServicio" name="servicio" required>
+          <option value="" selected disabled>Selecciona...</option>
+          <option>Alaciado nanoplastia</option>
+          <option>Extensiones de pestañas</option>
+          <option>Uñas (gel/acrílico)</option>
+          <option>Pedicure</option>
+          <option>Otro</option>
+        </select>
+        <small class="err" data-for="rServicio"></small>
+      </div>
+
+      <div class="form__grid">
+        <div class="form__row">
+          <label for="rFecha">Fecha *</label>
+          <input id="rFecha" name="fecha" type="date" required />
+          <small class="err" data-for="rFecha"></small>
+        </div>
+        <div class="form__row">
+          <label for="rHora">Hora *</label>
+          <input id="rHora" name="hora" type="time" required />
+          <small class="err" data-for="rHora"></small>
+        </div>
+      </div>
+
+      <div class="form__row">
+        <label for="rNotas">Notas</label>
+        <textarea id="rNotas" name="notas" rows="3" placeholder="Ej. tipo de cabello, diseño deseado, etc."></textarea>
+      </div>
+
+      <div class="form__actions">
+        <button type="submit" class="btn btn--primary">Enviar por correo</button>
+        <button type="button" id="btnReservaWA" class="btn btn--outline">Enviar por WhatsApp</button>
+      </div>
+
+      <p class="form__help">Dirección: Circuito Exterior Metropolitano 325, Metepec • Horario: Lun–Sáb 11:00–19:00</p>
+    </form>
+  </div>
+</section>
+
+ <!-- Servicios -->
+<section id="servicios" class="section" aria-labelledby="servicios-title">
+  <div class="container">
+    <h2 id="servicios-title" class="section__title">Servicios</h2>
+    <p class="section__subtitle">Especialidades del estudio, listos para ti.</p>
+
+    <!-- Controles carrusel (móvil) -->
+    <div class="services__controls">
+      <button class="srv-btn prev" aria-label="Anterior">‹</button>
+      <button class="srv-btn next" aria-label="Siguiente">›</button>
+    </div>
+
+    <!-- Carrusel mobile-first + grid en desktop -->
+    <ul class="services__scroller" role="list">
+      <!-- Alaciado -->
+      <li class="srv-card">
+        <div class="srv-card__head">
+          <!-- Icono: cabello -->
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M6 4c4 1 7 4 8 9 1 4-1 7-4 7-3 0-5-3-4-6 1-3 1-5 0-7zM14 3c3 2 5 5 6 9 1 5-2 9-6 9 3-2 4-5 3-8-1-3-2-6-3-10z"/>
+          </svg>
+          <h3>Alaciado nanoplastia</h3>
+        </div>
+
+        <p class="srv-card__desc">Brillo intenso, control de frizz y suavidad duradera.</p>
+        <ul class="srv-card__bullets">
+          <li>Sin encrespado</li>
+          <li>Resultado natural</li>
+          <li>Duración prolongada</li>
+        </ul>
+
+        <a class="btn btn--primary btn-reservar" href="#"
+           data-service="Alaciado nanoplastia">Reservar</a>
+      </li>
+
+      <!-- Pestañas -->
+      <li class="srv-card">
+        <div class="srv-card__head">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M3 12c4 0 8-2 9-5 1 3 5 5 9 5-4 1-8 3-9 6-1-3-5-5-9-6zM6 15l1 3M9 16l1 3M12 16l1 3M15 15l1 3"/>
+          </svg>
+          <h3>Extensiones de pestañas</h3>
+        </div>
+
+        <p class="srv-card__desc">Volumen y curvatura a tu medida.</p>
+        <ul class="srv-card__bullets">
+          <li>Look natural o glam</li>
+          <li>Adhesivo de alta calidad</li>
+          <li>Retouch opcional</li>
+        </ul>
+
+        <a class="btn btn--primary btn-reservar" href="#"
+           data-service="Extensiones de pestañas">Reservar</a>
+      </li>
+
+      <!-- Uñas -->
+      <li class="srv-card">
+        <div class="srv-card__head">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M5 12c0-4 2-6 7-6s7 2 7 6v5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM9 9v8M12 9v8M15 9v8"/>
+          </svg>
+          <h3>Uñas</h3>
+        </div>
+
+        <p class="srv-card__desc">Manicure, diseños y acripie profesional.</p>
+        <ul class="srv-card__bullets">
+          <li>Diseños personalizados</li>
+          <li>Acabado duradero</li>
+          <li>Higiene garantizada</li>
+        </ul>
+
+        <a class="btn btn--primary btn-reservar" href="#"
+           data-service="Uñas (gel/acrílico)">Reservar</a>
+      </li>
+
+      <!-- Pedicure -->
+      <li class="srv-card">
+        <div class="srv-card__head">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M7 4c2 0 3 2 3 3 0 1-1 2-2 2S6 8 6 7s0-3 1-3zm8 2c2 0 3 2 3 3s-1 2-2 2-2-1-2-2 0-3 1-3zM5 13h14v2a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/>
+          </svg>
+          <h3>Pedicure</h3>
+        </div>
+
+        <p class="srv-card__desc">Cuidado profundo y acabado impecable.</p>
+        <ul class="srv-card__bullets">
+          <li>Relajante y estético</li>
+          <li>Piel y uñas saludables</li>
+          <li>Opciones hidratantes</li>
+        </ul>
+
+        <a class="btn btn--primary btn-reservar" href="#"
+           data-service="Pedicure">Reservar</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+
+  <!-- Galería -->
+<section id="galeria" class="section" aria-labelledby="galeria-title">
+  <div class="container">
+    <h2 id="galeria-title" class="section__title">Galería</h2>
+    <p class="section__subtitle">Transformaciones reales, resultados auténticos.</p>
+
+    <!-- Controles carrusel (solo móvil) -->
+    <div class="gallery__controls">
+      <button class="gal-btn prev" aria-label="Anterior">‹</button>
+      <button class="gal-btn next" aria-label="Siguiente">›</button>
+    </div>
+
+    <!-- Galería responsiva -->
+    <div class="gallery__scroller" role="region" aria-label="Galería Beauty&Glam">
+      <figure class="gallery__item">
+        <img src="images/services/alaciado.jpeg" alt="Alaciado nanoplastia" loading="lazy">
+        <figcaption>Alaciado nanoplastia</figcaption>
+      </figure>
+
+      <figure class="gallery__item">
+        <img src="images/services/extension-generica.jpg" alt="Extensiones de pestañas" loading="lazy">
+        <figcaption>Extensiones de pestañas</figcaption>
+      </figure>
+
+      <figure class="gallery__item">
+        <img src="images/services/diseño de uñas.jpeg" alt="Diseño de uñas profesional" loading="lazy">
+        <figcaption>Diseño de uñas</figcaption>
+      </figure>
+
+      <figure class="gallery__item">
+        <img src="images/services/pedicure-generico.jpg" alt="Pedicure spa — resultado final" loading="lazy">
+        <figcaption>Pedicure spa</figcaption>
+      </figure>
+    </div>
+  </div>
+
+<!-- Modal visor (fullscreen) -->
+<div class="gallery__lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+  <button id="lightboxClose" class="close" type="button" aria-label="Cerrar (Esc)">×</button>
+  <img id="lightbox-img" src="" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+
+</section>
+
+
+  <!-- Ubicación y contacto -->
+  <section id="ubicacion" class="section" aria-labelledby="ubicacion-title">
+    <div class="container">
+      <h2 id="ubicacion-title" class="section__title">Ubicación</h2>
+      <address class="contact">
+        <p>Circuito Exterior Metropolitano 325, López Mateos, 20 de Noviembre,<br>
+        Col. Agrícola Lázaro Cárdenas, C.P. 52148, Metepec, Estado de México</p>
+        <p><a href="tel:+527229643851">729 964 3851</a> • <a href="mailto:fannypaonc78@gmail.com">fannypaonc78@gmail.com</a></p>
+        <p><strong>Horario:</strong> Lunes a sábado de 11:00 a 19:00 hrs</p>
+      </address>
+
+      <div class="map">
+        <iframe title="Mapa Beauty&Glam Studio" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Metepec&output=embed"></iframe>
+      </div>
+
+      <div class="cta-group">
+        <a id="ctaUbicacion" class="btn btn--primary" href="#" target="_blank" rel="noopener">Reservar WhatsApp</a>
+        <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&destination=Metepec" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="btn btn--ghost" href="tel:+527299643851">Llamar</a>
+      </div>
+    </div>
+  </section>
+
+<!-- Testimonios / Confianza -->
+<section id="confianza" class="section" aria-labelledby="confianza-title">
+  <div class="container">
+    <h2 id="confianza-title" class="section__title">Confianza y compromiso</h2>
+    <p class="section__subtitle">
+      En Beauty&Glam Studio creemos que la verdadera belleza se refleja en la satisfacción de cada cliente.
+    </p>
+
+    <div class="trust">
+      <blockquote class="trust__quote">
+        “Nuestro compromiso es ofrecer resultados profesionales con atención personalizada.
+        <strong>Beauty&Glam Studio</strong> combina técnica, calidad y estilo en cada servicio.”
+      </blockquote>
+
+      <div class="trust__badges">
+        <!-- Badges de confianza (placeholders, reemplázalos por íconos reales si los tienes) -->
+        <div class="badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2L2 7l10 5 10-5-10-5zm0 8l10-5v10l-10 5-10-5V5l10 5z"/></svg>
+          <span>Profesionalismo</span>
+        </div>
+        <div class="badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17l-5 3 1.9-5.8L4 9h6L12 3l2 6h6l-4.9 5.2L17 20z"/></svg>
+          <span>Calidad</span>
+        </div>
+        <div class="badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21c-4.9-2-8-6.6-8-11V7l8-3 8 3v3c0 4.4-3.1 9-8 11z"/></svg>
+          <span>Confianza</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="trust__cta">
+      ¿Primera vez con nosotros? Agenda tu cita y vive la experiencia Beauty&Glam.
+      <a href="#reservar" class="link-cta">Reservar ahora</a>
+    </p>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__wrap">
+      <p>© <span id="year"></span> Beauty&Glam Studio. Todos los derechos reservados.</p>
+      <ul class="social">
+        
+        <li><a href="#" aria-label="WhatsApp">WhatsApp</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
