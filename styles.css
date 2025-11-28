@@ -1225,3 +1225,65 @@ img {
   transition: transform .2s ease, background .2s ease;
 }
 .deal-dots .dot.is-active{ background:linear-gradient(90deg,var(--gold),var(--pink)); transform: scale(1.2) }
+
+/* ===== Footer base ===== */
+.footer {
+  background: #0e0f11;
+  color: #e5e5e5;
+  padding: 32px 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  margin-top: 60px;
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+}
+
+/* Contenedor interno */
+.footer__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.4rem;
+}
+
+@media (max-width: 640px) {
+  .footer__wrap {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Texto */
+.footer p {
+  margin: 0;
+  opacity: 0.85;
+}
+
+/* ===== Enlace de marca profesional ===== */
+.footer-brand-link {
+  color: var(--footer-accent, #4c8dff);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-brand-link:hover {
+  color: #ffffff;
+}
+
+/* ===== Redes sociales (lista simple) ===== */
+.social {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.social a {
+  text-decoration: none;
+  color: var(--footer-accent, #4c8dff);
+  font-weight: 500;
+}
+
+.social a:hover {
+  color: #ffffff;
+}
